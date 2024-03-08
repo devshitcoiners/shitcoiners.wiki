@@ -8,6 +8,6 @@ Follow us on [X](https://twitter.com/shitcoinersbtc/) for updates and whitelist 
 Supply: 5151
 Whitelist: yes
 
-Special thanks to
 
+Special thanks to
 [PokermonFace](https://twitter.com/pokermonfacenft)
